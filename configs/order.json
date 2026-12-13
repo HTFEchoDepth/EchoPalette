@@ -1,0 +1,14 @@
+{
+  "lfm_train": "train_poses.txt",
+  "lfm_val": "val_poses.txt",
+  "ess_train": "train_poses.txt",
+  "ess_val": "val_poses.txt",
+  "mls_finite_train": "train_poses.txt",
+  "mls_finite_val": "val_poses.txt",
+  "speech_fixed_train": "train_poses.txt",
+  "speech_fixed_val": "val_poses.txt",
+  "acoustic_tile_train": "train_poses.txt",
+  "acoustic_tile_val": "val_poses.txt",
+  "concrete_block_train": "train_poses.txt",
+  "concrete_block_val": "val_poses.txt"
+}

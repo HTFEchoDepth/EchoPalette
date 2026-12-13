@@ -1,0 +1,28 @@
+{
+  "version": "RIR70_SUPPLEMENT_V1",
+  "fs_hz": 44100,
+  "prefix_samples": 3087,
+  "reference": "gypsum",
+  "window_length": 1024,
+  "hop": 128,
+  "time_average_frames": 5,
+  "window": "periodic_hann",
+  "center": false,
+  "padding": false,
+  "detrend": false,
+  "frequency_smoothing": false,
+  "band_edges_hz": [
+    125,
+    250,
+    500,
+    1000,
+    2000,
+    4000
+  ],
+  "band_interval": "left_closed_right_open",
+  "relative_power_floor": 1e-08,
+  "min_valid_frames_per_frequency": 5,
+  "min_band_valid_cell_fraction": 0.5,
+  "min_retained_product_weight": 0.95,
+  "early_boundary_samples": 2205
+}

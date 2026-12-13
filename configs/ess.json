@@ -1,0 +1,103 @@
+{
+  "signal": "ess",
+  "hz": 44100,
+  "sha256": "f07bcd6486b17125ecf74895bc57dfcba16b618793c3420ba8f4b99a039a4e02",
+  "parameters": {
+    "type": "ESS",
+    "sweep_start_hz": 125,
+    "sweep_end_hz": 4000,
+    "chirp_samples": 4410,
+    "chirp_duration_s": 0.1,
+    "phase_rad": "sin(2*pi*125*L*(exp(t/L)-1)); L=0.1/log(4000/125); t=n/44100",
+    "raw_envelope": {
+      "window": "tukey",
+      "alpha": 0.1,
+      "sym": true
+    },
+    "filter": {
+      "kind": "causal_lowpass_fir",
+      "numtaps": 883,
+      "cutoff_hz": 3800,
+      "window": [
+        "kaiser",
+        8.6
+      ],
+      "pass_region_upper_hz": 3600,
+      "stop_region_start_hz": 4000,
+      "group_delay_samples": 441,
+      "group_delay_s": 0.01,
+      "delay_compensated": false,
+      "convolution": "full"
+    },
+    "emitted_samples": 5292,
+    "emitted_duration_s": 0.12,
+    "emitted_dtype": "float64",
+    "energy_time_integral": 0.00034800246824634993,
+    "energy_scaling": "one shared scalar after full FIR convolution",
+    "quantization": false,
+    "extra_spectral_window": false,
+    "finite_signal_note": "Nominal 125-4000 Hz sweep, measured rolloff near 4k; not an ideal brick-wall band limit",
+    "formula": "sin(2*pi*125*L*(exp(t/L)-1)); L=0.1/log(4000/125); t=n/44100",
+    "phase_rad_at_zero": 0,
+    "envelope": "Tukey alpha0.1 sym=True",
+    "energy_scale_from_filtered_raw": 0.08624607032688034,
+    "generation": {
+      "type": "ESS",
+      "formula": "sin(2*pi*125*L*(exp(t/L)-1)); L=0.1/log(4000/125); t=n/44100",
+      "phase_rad_at_zero": 0,
+      "sweep_start_hz": 125,
+      "sweep_end_hz": 4000,
+      "envelope": "Tukey alpha0.1 sym=True"
+    },
+    "replaces_only_excitation": true
+  },
+  "echo": {
+    "receive_gain": 0.1,
+    "convolution": "full",
+    "samples": 8378,
+    "duration_s": 0.18997732426303854,
+    "normalization": "none",
+    "clipping": false
+  },
+  "stft": {
+    "library": "librosa",
+    "n_fft": 2048,
+    "win_length": 2048,
+    "hop_length": 128,
+    "window": "hann",
+    "center": true,
+    "pad_mode": "constant",
+    "quantity": "linear_magnitude",
+    "frequency_crop_hz": [
+      125,
+      4000
+    ],
+    "full_shape": [
+      2,
+      1025,
+      66
+    ],
+    "cropped_shape": [
+      2,
+      180,
+      66
+    ],
+    "actual_retained_frequency_limits_hz": [
+      129.19921875,
+      3983.642578125
+    ]
+  },
+  "resize": {
+    "shape": [
+      2,
+      256,
+      256
+    ],
+    "dtype": "float32",
+    "resize": "bilinear",
+    "align_corners": false,
+    "antialias": true,
+    "amplitude_divisor": 1.0,
+    "unit_note": "Source already in floating full-scale PCM units; never divide again by 32768"
+  }
+}

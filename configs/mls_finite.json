@@ -1,0 +1,194 @@
+{
+  "signal": "mls_finite",
+  "hz": 44100,
+  "sha256": "cea6d426bf0aa439e5ea1a6fb218cf45d015e01a87ff0dd9fd5a89163c799430",
+  "parameters": {
+    "type": "finite-window MLS-derived excitation",
+    "chirp_samples": 4410,
+    "chirp_duration_s": 0.1,
+    "phase_rad": "not a deterministic swept sinusoid; see generation",
+    "raw_envelope": {
+      "window": "tukey",
+      "alpha": 0.1,
+      "sym": true
+    },
+    "filter": {
+      "kind": "causal_lowpass_fir",
+      "numtaps": 883,
+      "cutoff_hz": 3800,
+      "window": [
+        "kaiser",
+        8.6
+      ],
+      "pass_region_upper_hz": 3600,
+      "stop_region_start_hz": 4000,
+      "group_delay_samples": 441,
+      "group_delay_s": 0.01,
+      "delay_compensated": false,
+      "convolution": "full"
+    },
+    "emitted_samples": 5292,
+    "emitted_duration_s": 0.12,
+    "emitted_dtype": "float64",
+    "energy_time_integral": 0.00034800246824634993,
+    "energy_scaling": "one shared scalar after full FIR convolution",
+    "quantization": false,
+    "extra_spectral_window": false,
+    "degree": 13,
+    "generator": "scipy.signal.max_len_seq",
+    "taps": [
+      12,
+      11,
+      8
+    ],
+    "initial_state": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "native_period_samples": 8191,
+    "finite_selection": "first4410 samples, no repeat",
+    "mapping": "0->-1,1->+1",
+    "envelope": "Tukey alpha0.1 sym=True",
+    "not_full_period_MLS_measurement": true,
+    "source_generation_extra_bandlimit": {
+      "kind": "causal4th-order Butterworth highpass125Hz",
+      "implementation": "scipy.signal.sosfilt, zero initial state, output remains4410; transients retained, no delay compensation",
+      "sos": [
+        [
+          0.9769990785214745,
+          -1.953998157042949,
+          0.9769990785214745,
+          1.0,
+          -1.9673147075453505,
+          0.9676267429157053
+        ],
+        [
+          1.0,
+          -2.0,
+          1.0,
+          1.0,
+          -1.9861471712466903,
+          0.9864621936301361
+        ]
+      ],
+      "upper_bandlimit": "unchanged common883tap FIR3800Hz cutoff"
+    },
+    "degree_rationale": "smallest MLS period >=4410 samples is2^13-1; full-period state and balance checked before finite prefix",
+    "energy_scale_from_filtered_raw": 0.14972260964774262,
+    "generation": {
+      "type": "finite-window MLS-derived excitation",
+      "degree": 13,
+      "generator": "scipy.signal.max_len_seq",
+      "taps": [
+        12,
+        11,
+        8
+      ],
+      "initial_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "native_period_samples": 8191,
+      "finite_selection": "first4410 samples, no repeat",
+      "mapping": "0->-1,1->+1",
+      "envelope": "Tukey alpha0.1 sym=True",
+      "not_full_period_MLS_measurement": true,
+      "source_generation_extra_bandlimit": {
+        "kind": "causal4th-order Butterworth highpass125Hz",
+        "implementation": "scipy.signal.sosfilt, zero initial state, output remains4410; transients retained, no delay compensation",
+        "sos": [
+          [
+            0.9769990785214745,
+            -1.953998157042949,
+            0.9769990785214745,
+            1.0,
+            -1.9673147075453505,
+            0.9676267429157053
+          ],
+          [
+            1.0,
+            -2.0,
+            1.0,
+            1.0,
+            -1.9861471712466903,
+            0.9864621936301361
+          ]
+        ],
+        "upper_bandlimit": "unchanged common883tap FIR3800Hz cutoff"
+      },
+      "degree_rationale": "smallest MLS period >=4410 samples is2^13-1; full-period state and balance checked before finite prefix"
+    },
+    "replaces_only_excitation": true
+  },
+  "echo": {
+    "receive_gain": 0.1,
+    "convolution": "full",
+    "samples": 8378,
+    "duration_s": 0.18997732426303854,
+    "normalization": "none",
+    "clipping": false
+  },
+  "stft": {
+    "library": "librosa",
+    "n_fft": 2048,
+    "win_length": 2048,
+    "hop_length": 128,
+    "window": "hann",
+    "center": true,
+    "pad_mode": "constant",
+    "quantity": "linear_magnitude",
+    "frequency_crop_hz": [
+      125,
+      4000
+    ],
+    "full_shape": [
+      2,
+      1025,
+      66
+    ],
+    "cropped_shape": [
+      2,
+      180,
+      66
+    ],
+    "actual_retained_frequency_limits_hz": [
+      129.19921875,
+      3983.642578125
+    ]
+  },
+  "resize": {
+    "shape": [
+      2,
+      256,
+      256
+    ],
+    "dtype": "float32",
+    "resize": "bilinear",
+    "align_corners": false,
+    "antialias": true,
+    "amplitude_divisor": 1.0,
+    "unit_note": "Source already in floating full-scale PCM units; never divide again by 32768"
+  }
+}

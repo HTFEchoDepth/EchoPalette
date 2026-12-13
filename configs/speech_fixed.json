@@ -1,0 +1,176 @@
+{
+  "signal": "speech_fixed",
+  "hz": 44100,
+  "sha256": "1869f3b0fe83850fff6a97c0dd59c477997a7486444ba7a42955f99b697c4ebb",
+  "parameters": {
+    "type": "fixed speech excerpt",
+    "chirp_samples": 4410,
+    "chirp_duration_s": 0.1,
+    "phase_rad": "not a deterministic swept sinusoid; see generation",
+    "raw_envelope": {
+      "window": "tukey",
+      "alpha": 0.1,
+      "sym": true
+    },
+    "filter": {
+      "kind": "causal_lowpass_fir",
+      "numtaps": 883,
+      "cutoff_hz": 3800,
+      "window": [
+        "kaiser",
+        8.6
+      ],
+      "pass_region_upper_hz": 3600,
+      "stop_region_start_hz": 4000,
+      "group_delay_samples": 441,
+      "group_delay_s": 0.01,
+      "delay_compensated": false,
+      "convolution": "full"
+    },
+    "emitted_samples": 5292,
+    "emitted_duration_s": 0.12,
+    "emitted_dtype": "float64",
+    "energy_time_integral": 0.00034800246824634993,
+    "energy_scaling": "one shared scalar after full FIR convolution",
+    "quantization": false,
+    "extra_spectral_window": false,
+    "speaker_id": "5703",
+    "chapter_id": "47212",
+    "utterance_id": "5703-47212-0000",
+    "narrator": "Garth Comira",
+    "source_url": "https://librosa.org/data/audio/5703-47212-0000.ogg",
+    "collection": "https://www.openslr.org/12/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence_sha256": "1c5bd5eb792ff0d2fbe895e3a3dd0acf3beb48ee364e64e12cde3a646304a9f4",
+    "original_sha256": "a284612b46af0535f7e1873758c4387bb8369f6dbbe192ffdec1f171108f98dd",
+    "original_Fs": 22050,
+    "selection_rule": "first non-overlapping100ms block with native RMS >=0.02*recording global peak; frozen without test metrics",
+    "start_native_sample": 6615,
+    "end_native_sample_exclusive": 8820,
+    "start_seconds": 0.3,
+    "end_seconds": 0.4,
+    "resampling": "scipy.signal.resample_poly default Kaiser5; exact ratio44100/originalFs",
+    "envelope": "Tukey alpha0.1 sym=True",
+    "scope": "only this fixed voice excerpt, not all natural speech",
+    "source_generation_extra_bandlimit": {
+      "kind": "causal4th-order Butterworth highpass125Hz",
+      "implementation": "scipy.signal.sosfilt, zero initial state, output remains4410; transients retained, no delay compensation",
+      "sos": [
+        [
+          0.9769990785214745,
+          -1.953998157042949,
+          0.9769990785214745,
+          1.0,
+          -1.9673147075453505,
+          0.9676267429157053
+        ],
+        [
+          1.0,
+          -2.0,
+          1.0,
+          1.0,
+          -1.9861471712466903,
+          0.9864621936301361
+        ]
+      ],
+      "upper_bandlimit": "unchanged common883tap FIR3800Hz cutoff"
+    },
+    "energy_scale_from_filtered_raw": 0.43140544279758325,
+    "generation": {
+      "type": "fixed speech excerpt",
+      "speaker_id": "5703",
+      "chapter_id": "47212",
+      "utterance_id": "5703-47212-0000",
+      "narrator": "Garth Comira",
+      "source_url": "https://librosa.org/data/audio/5703-47212-0000.ogg",
+      "collection": "https://www.openslr.org/12/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence_sha256": "1c5bd5eb792ff0d2fbe895e3a3dd0acf3beb48ee364e64e12cde3a646304a9f4",
+      "original_sha256": "a284612b46af0535f7e1873758c4387bb8369f6dbbe192ffdec1f171108f98dd",
+      "original_Fs": 22050,
+      "selection_rule": "first non-overlapping100ms block with native RMS >=0.02*recording global peak; frozen without test metrics",
+      "start_native_sample": 6615,
+      "end_native_sample_exclusive": 8820,
+      "start_seconds": 0.3,
+      "end_seconds": 0.4,
+      "resampling": "scipy.signal.resample_poly default Kaiser5; exact ratio44100/originalFs",
+      "envelope": "Tukey alpha0.1 sym=True",
+      "scope": "only this fixed voice excerpt, not all natural speech",
+      "source_generation_extra_bandlimit": {
+        "kind": "causal4th-order Butterworth highpass125Hz",
+        "implementation": "scipy.signal.sosfilt, zero initial state, output remains4410; transients retained, no delay compensation",
+        "sos": [
+          [
+            0.9769990785214745,
+            -1.953998157042949,
+            0.9769990785214745,
+            1.0,
+            -1.9673147075453505,
+            0.9676267429157053
+          ],
+          [
+            1.0,
+            -2.0,
+            1.0,
+            1.0,
+            -1.9861471712466903,
+            0.9864621936301361
+          ]
+        ],
+        "upper_bandlimit": "unchanged common883tap FIR3800Hz cutoff"
+      }
+    },
+    "replaces_only_excitation": true
+  },
+  "echo": {
+    "receive_gain": 0.1,
+    "convolution": "full",
+    "samples": 8378,
+    "duration_s": 0.18997732426303854,
+    "normalization": "none",
+    "clipping": false
+  },
+  "stft": {
+    "library": "librosa",
+    "n_fft": 2048,
+    "win_length": 2048,
+    "hop_length": 128,
+    "window": "hann",
+    "center": true,
+    "pad_mode": "constant",
+    "quantity": "linear_magnitude",
+    "frequency_crop_hz": [
+      125,
+      4000
+    ],
+    "full_shape": [
+      2,
+      1025,
+      66
+    ],
+    "cropped_shape": [
+      2,
+      180,
+      66
+    ],
+    "actual_retained_frequency_limits_hz": [
+      129.19921875,
+      3983.642578125
+    ]
+  },
+  "resize": {
+    "shape": [
+      2,
+      256,
+      256
+    ],
+    "dtype": "float32",
+    "resize": "bilinear",
+    "align_corners": false,
+    "antialias": true,
+    "amplitude_divisor": 1.0,
+    "unit_note": "Source already in floating full-scale PCM units; never divide again by 32768"
+  }
+}

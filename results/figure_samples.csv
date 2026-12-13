@@ -1,0 +1,10 @@
+figure,row,pose_id,basis
+3,1,ROOM_P1V1_04__Q1_04__YAW315,exact RGB after nearest-neighbor display scaling
+3,2,ROOM_P4V1_06__Q1_01__YAW45,exact RGB after nearest-neighbor display scaling
+3,3,ROOM_P10V1_06__Q3_04__YAW315,exact RGB after nearest-neighbor display scaling
+3,4,ROOM_P11V1_08__Q3_05__YAW270,exact RGB after nearest-neighbor display scaling
+6,1,ROOM_P2V1_03__Q1_03__YAW45,"joint GT and three saved predictions, panel color match"
+6,2,ROOM_P4V1_06__Q1_02__YAW180,"joint GT and three saved predictions, panel color match"
+6,3,ROOM_P5CV1_04__Q2_04__YAW270,"joint GT and three saved predictions, panel color match"
+6,4,ROOM_P8V1_06__Q1_02__YAW90,"joint GT and three saved predictions, panel color match"
+7,1,ROOM_P1V1_03__Q1_01__YAW0,"inferred via coherence color match, no final drawing source"

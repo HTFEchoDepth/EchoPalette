@@ -1,0 +1,181 @@
+material_id,material,name,parameter,hz,value
+m1,gypsum,Gypsum Board,absorption,125.0,0.28999999165534973
+m1,gypsum,Gypsum Board,absorption,250.0,0.10000000149011612
+m1,gypsum,Gypsum Board,absorption,500.0,0.05000000074505806
+m1,gypsum,Gypsum Board,absorption,1000.0,0.03999999910593033
+m1,gypsum,Gypsum Board,absorption,2000.0,0.07000000029802322
+m1,gypsum,Gypsum Board,absorption,4000.0,0.09000000357627869
+m1,gypsum,Gypsum Board,scattering,125.0,0.10000000149011612
+m1,gypsum,Gypsum Board,scattering,250.0,0.10999999940395355
+m1,gypsum,Gypsum Board,scattering,500.0,0.11999999731779099
+m1,gypsum,Gypsum Board,scattering,1000.0,0.12999999523162842
+m1,gypsum,Gypsum Board,scattering,2000.0,0.14000000059604645
+m1,gypsum,Gypsum Board,scattering,4000.0,0.15000000596046448
+m1,gypsum,Gypsum Board,transmission,125.0,0.03500000014901161
+m1,gypsum,Gypsum Board,transmission,250.0,0.012500000186264515
+m1,gypsum,Gypsum Board,transmission,500.0,0.00559999980032444
+m1,gypsum,Gypsum Board,transmission,1000.0,0.0024999999441206455
+m1,gypsum,Gypsum Board,transmission,2000.0,0.0013000000035390258
+m1,gypsum,Gypsum Board,transmission,4000.0,0.0031999999191612005
+m2,wood_thin,"wood, Thin",absorption,125.0,0.41999998688697815
+m2,wood_thin,"wood, Thin",absorption,250.0,0.20999999344348907
+m2,wood_thin,"wood, Thin",absorption,500.0,0.10000000149011612
+m2,wood_thin,"wood, Thin",absorption,1000.0,0.07999999821186066
+m2,wood_thin,"wood, Thin",absorption,2000.0,0.05999999865889549
+m2,wood_thin,"wood, Thin",absorption,4000.0,0.05999999865889549
+m2,wood_thin,"wood, Thin",scattering,125.0,0.10000000149011612
+m2,wood_thin,"wood, Thin",scattering,250.0,0.10000000149011612
+m2,wood_thin,"wood, Thin",scattering,500.0,0.10000000149011612
+m2,wood_thin,"wood, Thin",scattering,1000.0,0.10000000149011612
+m2,wood_thin,"wood, Thin",scattering,2000.0,0.10000000149011612
+m2,wood_thin,"wood, Thin",scattering,4000.0,0.15000000596046448
+m2,wood_thin,"wood, Thin",transmission,125.0,0.20000000298023224
+m2,wood_thin,"wood, Thin",transmission,250.0,0.125
+m2,wood_thin,"wood, Thin",transmission,500.0,0.07900000363588333
+m2,wood_thin,"wood, Thin",transmission,1000.0,0.10000000149011612
+m2,wood_thin,"wood, Thin",transmission,2000.0,0.08900000154972076
+m2,wood_thin,"wood, Thin",transmission,4000.0,0.05000000074505806
+m3,glass,Glass,absorption,125.0,0.3499999940395355
+m3,glass,Glass,absorption,250.0,0.25
+m3,glass,Glass,absorption,500.0,0.18000000715255737
+m3,glass,Glass,absorption,1000.0,0.11999999731779099
+m3,glass,Glass,absorption,2000.0,0.07000000029802322
+m3,glass,Glass,absorption,4000.0,0.05000000074505806
+m3,glass,Glass,scattering,125.0,0.05000000074505806
+m3,glass,Glass,scattering,250.0,0.05000000074505806
+m3,glass,Glass,scattering,500.0,0.05000000074505806
+m3,glass,Glass,scattering,1000.0,0.05000000074505806
+m3,glass,Glass,scattering,2000.0,0.05000000074505806
+m3,glass,Glass,scattering,4000.0,0.05000000074505806
+m3,glass,Glass,transmission,125.0,0.125
+m3,glass,Glass,transmission,250.0,0.08900000154972076
+m3,glass,Glass,transmission,500.0,0.05000000074505806
+m3,glass,Glass,transmission,1000.0,0.02800000086426735
+m3,glass,Glass,transmission,2000.0,0.02199999988079071
+m3,glass,Glass,transmission,4000.0,0.07900000363588333
+m4,acoustic_tile,Acoustic Tile,absorption,125.0,0.5
+m4,acoustic_tile,Acoustic Tile,absorption,250.0,0.699999988079071
+m4,acoustic_tile,Acoustic Tile,absorption,500.0,0.6000000238418579
+m4,acoustic_tile,Acoustic Tile,absorption,1000.0,0.699999988079071
+m4,acoustic_tile,Acoustic Tile,absorption,2000.0,0.699999988079071
+m4,acoustic_tile,Acoustic Tile,absorption,4000.0,0.5
+m4,acoustic_tile,Acoustic Tile,scattering,125.0,0.10000000149011612
+m4,acoustic_tile,Acoustic Tile,scattering,250.0,0.15000000596046448
+m4,acoustic_tile,Acoustic Tile,scattering,500.0,0.20000000298023224
+m4,acoustic_tile,Acoustic Tile,scattering,1000.0,0.20000000298023224
+m4,acoustic_tile,Acoustic Tile,scattering,2000.0,0.25
+m4,acoustic_tile,Acoustic Tile,scattering,4000.0,0.30000001192092896
+m4,acoustic_tile,Acoustic Tile,transmission,125.0,0.05000000074505806
+m4,acoustic_tile,Acoustic Tile,transmission,250.0,0.03999999910593033
+m4,acoustic_tile,Acoustic Tile,transmission,500.0,0.029999999329447746
+m4,acoustic_tile,Acoustic Tile,transmission,1000.0,0.019999999552965164
+m4,acoustic_tile,Acoustic Tile,transmission,2000.0,0.004999999888241291
+m4,acoustic_tile,Acoustic Tile,transmission,4000.0,0.0020000000949949026
+m5,concrete_block,Concrete Block,absorption,125.0,0.36000001430511475
+m5,concrete_block,Concrete Block,absorption,250.0,0.4399999976158142
+m5,concrete_block,Concrete Block,absorption,500.0,0.3100000023841858
+m5,concrete_block,Concrete Block,absorption,1000.0,0.28999999165534973
+m5,concrete_block,Concrete Block,absorption,2000.0,0.38999998569488525
+m5,concrete_block,Concrete Block,absorption,4000.0,0.20999999344348907
+m5,concrete_block,Concrete Block,scattering,125.0,0.10000000149011612
+m5,concrete_block,Concrete Block,scattering,250.0,0.11999999731779099
+m5,concrete_block,Concrete Block,scattering,500.0,0.15000000596046448
+m5,concrete_block,Concrete Block,scattering,1000.0,0.20000000298023224
+m5,concrete_block,Concrete Block,scattering,2000.0,0.30000001192092896
+m5,concrete_block,Concrete Block,scattering,4000.0,0.4000000059604645
+m5,concrete_block,Concrete Block,transmission,125.0,0.019999999552965164
+m5,concrete_block,Concrete Block,transmission,250.0,0.009999999776482582
+m5,concrete_block,Concrete Block,transmission,500.0,0.006300000008195639
+m5,concrete_block,Concrete Block,transmission,1000.0,0.0035000001080334187
+m5,concrete_block,Concrete Block,transmission,2000.0,0.0010999999940395355
+m5,concrete_block,Concrete Block,transmission,4000.0,0.0006000000284984708
+m6,concrete_block_painted,"Concrete Block, Painted",absorption,125.0,0.10000000149011612
+m6,concrete_block_painted,"Concrete Block, Painted",absorption,250.0,0.05000000074505806
+m6,concrete_block_painted,"Concrete Block, Painted",absorption,500.0,0.05999999865889549
+m6,concrete_block_painted,"Concrete Block, Painted",absorption,1000.0,0.07000000029802322
+m6,concrete_block_painted,"Concrete Block, Painted",absorption,2000.0,0.09000000357627869
+m6,concrete_block_painted,"Concrete Block, Painted",absorption,4000.0,0.07999999821186066
+m6,concrete_block_painted,"Concrete Block, Painted",scattering,125.0,0.10000000149011612
+m6,concrete_block_painted,"Concrete Block, Painted",scattering,250.0,0.10999999940395355
+m6,concrete_block_painted,"Concrete Block, Painted",scattering,500.0,0.12999999523162842
+m6,concrete_block_painted,"Concrete Block, Painted",scattering,1000.0,0.15000000596046448
+m6,concrete_block_painted,"Concrete Block, Painted",scattering,2000.0,0.1599999964237213
+m6,concrete_block_painted,"Concrete Block, Painted",scattering,4000.0,0.20000000298023224
+m6,concrete_block_painted,"Concrete Block, Painted",transmission,125.0,0.019999999552965164
+m6,concrete_block_painted,"Concrete Block, Painted",transmission,250.0,0.009999999776482582
+m6,concrete_block_painted,"Concrete Block, Painted",transmission,500.0,0.006300000008195639
+m6,concrete_block_painted,"Concrete Block, Painted",transmission,1000.0,0.0035000001080334187
+m6,concrete_block_painted,"Concrete Block, Painted",transmission,2000.0,0.0010999999940395355
+m6,concrete_block_painted,"Concrete Block, Painted",transmission,4000.0,0.0006000000284984708
+m7,brick,Brick,absorption,125.0,0.019999999552965164
+m7,brick,Brick,absorption,250.0,0.019999999552965164
+m7,brick,Brick,absorption,500.0,0.029999999329447746
+m7,brick,Brick,absorption,1000.0,0.03999999910593033
+m7,brick,Brick,absorption,2000.0,0.05000000074505806
+m7,brick,Brick,absorption,4000.0,0.07000000029802322
+m7,brick,Brick,scattering,125.0,0.20000000298023224
+m7,brick,Brick,scattering,250.0,0.25
+m7,brick,Brick,scattering,500.0,0.30000001192092896
+m7,brick,Brick,scattering,1000.0,0.3499999940395355
+m7,brick,Brick,scattering,2000.0,0.4000000059604645
+m7,brick,Brick,scattering,4000.0,0.44999998807907104
+m7,brick,Brick,transmission,125.0,0.02500000037252903
+m7,brick,Brick,transmission,250.0,0.01899999938905239
+m7,brick,Brick,transmission,500.0,0.009999999776482582
+m7,brick,Brick,transmission,1000.0,0.0044999998062849045
+m7,brick,Brick,transmission,2000.0,0.0017999999690800905
+m7,brick,Brick,transmission,4000.0,0.008899999782443047
+m8,concrete,Concrete,absorption,125.0,0.009999999776482582
+m8,concrete,Concrete,absorption,250.0,0.009999999776482582
+m8,concrete,Concrete,absorption,500.0,0.009999999776482582
+m8,concrete,Concrete,absorption,1000.0,0.019999999552965164
+m8,concrete,Concrete,absorption,2000.0,0.019999999552965164
+m8,concrete,Concrete,absorption,4000.0,0.019999999552965164
+m8,concrete,Concrete,scattering,125.0,0.10000000149011612
+m8,concrete,Concrete,scattering,250.0,0.10999999940395355
+m8,concrete,Concrete,scattering,500.0,0.11999999731779099
+m8,concrete,Concrete,scattering,1000.0,0.12999999523162842
+m8,concrete,Concrete,scattering,2000.0,0.14000000059604645
+m8,concrete,Concrete,scattering,4000.0,0.15000000596046448
+m8,concrete,Concrete,transmission,125.0,0.004000000189989805
+m8,concrete,Concrete,transmission,250.0,0.007899999618530273
+m8,concrete,Concrete,transmission,500.0,0.00559999980032444
+m8,concrete,Concrete,transmission,1000.0,0.0015999999595806003
+m8,concrete,Concrete,transmission,2000.0,0.00139999995008111
+m8,concrete,Concrete,transmission,4000.0,0.0005000000237487257
+m9,concrete_rough,"Concrete, Rough",absorption,125.0,0.009999999776482582
+m9,concrete_rough,"Concrete, Rough",absorption,250.0,0.019999999552965164
+m9,concrete_rough,"Concrete, Rough",absorption,500.0,0.03999999910593033
+m9,concrete_rough,"Concrete, Rough",absorption,1000.0,0.05999999865889549
+m9,concrete_rough,"Concrete, Rough",absorption,2000.0,0.07999999821186066
+m9,concrete_rough,"Concrete, Rough",absorption,4000.0,0.10000000149011612
+m9,concrete_rough,"Concrete, Rough",scattering,125.0,0.10000000149011612
+m9,concrete_rough,"Concrete, Rough",scattering,250.0,0.11999999731779099
+m9,concrete_rough,"Concrete, Rough",scattering,500.0,0.15000000596046448
+m9,concrete_rough,"Concrete, Rough",scattering,1000.0,0.20000000298023224
+m9,concrete_rough,"Concrete, Rough",scattering,2000.0,0.25
+m9,concrete_rough,"Concrete, Rough",scattering,4000.0,0.30000001192092896
+m9,concrete_rough,"Concrete, Rough",transmission,125.0,0.004000000189989805
+m9,concrete_rough,"Concrete, Rough",transmission,250.0,0.007899999618530273
+m9,concrete_rough,"Concrete, Rough",transmission,500.0,0.00559999980032444
+m9,concrete_rough,"Concrete, Rough",transmission,1000.0,0.0015999999595806003
+m9,concrete_rough,"Concrete, Rough",transmission,2000.0,0.00139999995008111
+m9,concrete_rough,"Concrete, Rough",transmission,4000.0,0.0005000000237487257
+m10,plaster_cmu,Plaster on Concrete Block,absorption,125.0,0.11999999731779099
+m10,plaster_cmu,Plaster on Concrete Block,absorption,250.0,0.09000000357627869
+m10,plaster_cmu,Plaster on Concrete Block,absorption,500.0,0.07000000029802322
+m10,plaster_cmu,Plaster on Concrete Block,absorption,1000.0,0.05000000074505806
+m10,plaster_cmu,Plaster on Concrete Block,absorption,2000.0,0.05000000074505806
+m10,plaster_cmu,Plaster on Concrete Block,absorption,4000.0,0.03999999910593033
+m10,plaster_cmu,Plaster on Concrete Block,scattering,125.0,0.20000000298023224
+m10,plaster_cmu,Plaster on Concrete Block,scattering,250.0,0.25
+m10,plaster_cmu,Plaster on Concrete Block,scattering,500.0,0.30000001192092896
+m10,plaster_cmu,Plaster on Concrete Block,scattering,1000.0,0.3499999940395355
+m10,plaster_cmu,Plaster on Concrete Block,scattering,2000.0,0.4000000059604645
+m10,plaster_cmu,Plaster on Concrete Block,scattering,4000.0,0.44999998807907104
+m10,plaster_cmu,Plaster on Concrete Block,transmission,125.0,0.019999999552965164
+m10,plaster_cmu,Plaster on Concrete Block,transmission,250.0,0.009999999776482582
+m10,plaster_cmu,Plaster on Concrete Block,transmission,500.0,0.006300000008195639
+m10,plaster_cmu,Plaster on Concrete Block,transmission,1000.0,0.0035000001080334187
+m10,plaster_cmu,Plaster on Concrete Block,transmission,2000.0,0.00011000000085914508
+m10,plaster_cmu,Plaster on Concrete Block,transmission,4000.0,0.0006300000241026282

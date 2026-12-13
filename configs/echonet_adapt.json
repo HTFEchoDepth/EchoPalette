@@ -1,0 +1,49 @@
+{
+  "seed": 42,
+  "depth_scale_m": 30.0,
+  "optimizer": "AdamW",
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "eps": 1e-08,
+  "init_type": "normal",
+  "init_gain": 0.02,
+  "input_shape": [
+    2,
+    256,
+    256
+  ],
+  "target_shape": [
+    1,
+    128,
+    128
+  ],
+  "validation_every_epochs": 1,
+  "checkpoint_selection": "val_room_macro_rmse",
+  "test_during_training": false,
+  "loss": "masked_l1",
+  "training_released": true,
+  "name": "echonet",
+  "model": {
+    "name": "echonet_simple_audio_depthnet_only_bv2_v0",
+    "generator": "echonet_simple_audio_depthnet_only_bv2_v0",
+    "simple_audio_depthnet": {
+      "max_depth": 30.0,
+      "audio_shape": [
+        2,
+        256,
+        256
+      ]
+    }
+  },
+  "normalized_output": false,
+  "epochs": 30,
+  "batch_size": 32,
+  "grad_accum_steps": 8,
+  "learning_rate": 0.0002,
+  "weight_decay": 0.0,
+  "scheduler": {
+    "mode": "none"
+  }
+}
