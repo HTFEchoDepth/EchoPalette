@@ -1,5 +1,18 @@
 # Data and protocol
 
+[← EchoPalette](../README.md) · [Experiments](experiments.md) · [Sources and permissions](provenance.md)
+
+The EchoPalette room files and excitation waveforms are pending release. You can already [check Tables 5–7 and the values behind Figures 4, 5 and 8](experiments.md#check-the-reported-results) using the room-level measurements in this repository.
+
+## Choosing the files you need
+
+- **[Inspect one test pose](experiments.md#echo-inputs-and-room-splits)** with `test_ROOM_P2V1_03.h5` and the four waveforms `lfm.npy`, `ess.npy`, `mls_finite.npy` and `speech_fixed.npy` (97.6 MB in total). This example requires no model weights.
+- **[Train the baselines](experiments.md#baseline-training-and-evaluation)** with 60 training rooms, 11 validation rooms and the waveform for each training run. For [fine-tuning and continued training](experiments.md#fine-tuning-and-continued-training), use the same rooms and the selected LFM baseline for each network.
+- **[Evaluate across materials](experiments.md#cross-material-evaluation)** with the 11 test rooms, the matching waveforms and your own selected checkpoints.
+- **[Compute acoustic descriptors](experiments.md#rir-changes-and-depth-errors)** with the 11 test rooms and `poses.csv`.
+
+## Room file format
+
 The flat data folder contains one uncompressed HDF5 file per room. A file is named `SPLIT_ROOM_ID.h5`. The experiment uses 60 train, 11 validation and 11 test rooms, with 20 positions and eight headings per room. A test condition has 1,760 images. The split files define room membership. The two pose lists retain the pre-shuffle order used in training and validation.
 
 | Field | Shape and meaning |

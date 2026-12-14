@@ -27,6 +27,8 @@ python scripts/plots.py build
 
 Use a fresh output directory for each run. The [statistics script](../scripts/results.py) writes `build/values.csv`. Find each table or figure in the `group` column. Use `value` for calculations and `display` for comparison with the manuscript.
 
+For a quick check, look up `T5` and `echonet/lfm/rmse` in `build/values.csv`. The displayed value should be **0.4106 m**, the first RMSE in [Table 5](../README.md#gypsum-board-baselines).
+
 | Paper | Group | Expected entries |
 |---|---|---:|
 | Table 5 | T5 | 72 |
@@ -42,7 +44,7 @@ The [plotting script](../scripts/plots.py) writes `F4.png`, `F5.png` and `F8.png
 
 ## Set up EchoPalette
 
-The following experiments require [EchoPalette room files](data.md). The download link is pending. The reader starts from simulated room impulse responses (RIRs). This repository does not include the Blender projects or the RIR simulation pipeline.
+The following experiments require EchoPalette room files, which are pending release. See [which files each experiment needs](data.md#choosing-the-files-you-need). The reader starts from simulated room impulse responses (RIRs). This repository does not include the Blender projects or the RIR simulation pipeline.
 
 In the Python 3.10 environment above, install the remaining dependencies. Set `ECHOPALETTE_DATA` to the folder containing the room files and waveforms. Replace the example path below with yours.
 

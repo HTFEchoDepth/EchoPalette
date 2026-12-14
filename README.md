@@ -2,7 +2,9 @@
 
 **Same Layout, Different Predictions? A Material Perspective on Echo-Based Depth Estimation**
 
-Paper (link pending) · [Data format](docs/data.md) · **[Experiments →](docs/experiments.md)**
+Paper link pending · [Data&nbsp;format](docs/data.md) · **[Experiments&nbsp;→](docs/experiments.md)**
+
+You can [check the reported results](docs/experiments.md#check-the-reported-results) on a CPU using the included room-level measurements. The room files and waveforms needed for training and evaluation are pending release.
 
 <table>
 <tr>
@@ -16,7 +18,7 @@ Paper (link pending) · [Data format](docs/data.md) · **[Experiments →](docs/
 </tr>
 </table>
 
-**Figure 1. Depth predictions for two wall materials.** The room geometry, listener pose, excitation signal and network weights are identical in both tests. The bottom row shows the prediction for Gypsum Board on the left, the shared ground truth in the centre and the prediction for Acoustic Tile on the right.
+**Figure 1. Depth predictions for two wall materials.** The room geometry, listener pose, excitation signal and network weights are identical in both tests. The bottom row shows the Gypsum Board prediction on the left, the shared ground truth in the centre and the Acoustic Tile prediction on the right. [View Figure 1 at full size](docs/figures/figure-1.png)
 
 > For all three networks, depth RMSE rose when we replaced the Gypsum Board used in training.
 
@@ -28,7 +30,7 @@ At each pose, we rendered one depth map with Habitat-Sim and simulated a binaura
 
 <p align="center"><img src="docs/figures/figure-2.png" width="624" alt="Eleven room layout families, pose sampling and echo synthesis. Ten wall materials and four excitation signals yield 40 inputs per pose, all with the same depth map."></p>
 
-**Figure 2. From one pose to 40 echo inputs.** P1–P11 denote the room layout families. The grid shows ten wall materials in rows and four excitation signals in columns. The highlighted cell pairs Acoustic Tile (m<sub>4</sub>) with a linearly frequency-modulated (LFM) sweep. All 40 inputs at pose <em>q</em> share the same depth map <em>D</em><sub>q</sub>.
+**Figure 2. From one pose to 40 echo inputs.** P1–P11 denote the room layout families. The grid shows ten wall materials in rows and four excitation signals in columns. The highlighted cell pairs Acoustic Tile (m<sub>4</sub>) with a linearly frequency-modulated (LFM) sweep. All 40 inputs at pose <em>q</em> share the same depth map <em>D</em><sub>q</sub>. [View Figure 2 at full size](docs/figures/figure-2.png)
 
 We convolve the sweep with the first 70 ms of each ear’s RIR. We then convert both echoes to magnitude spectrograms and resize them to form a 2 × 256 × 256 input.
 
@@ -87,7 +89,3 @@ The layouts and methods described in [ZInD](https://github.com/zillow/zind), [La
 For the speech signal, we used a short [LibriSpeech](https://www.openslr.org/12/) excerpt available through [librosa](https://github.com/librosa/librosa). See the [source and processing notes](docs/provenance.md) for the recording credit and processing steps.
 
 </details>
-
----
-
-The repository includes code and room-level results. The EchoPalette data link is pending.
