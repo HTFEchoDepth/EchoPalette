@@ -1,48 +1,39 @@
-# EchoPalette
+<h1 align="center">EchoPalette</h1>
 
-**Same Layout, Different Predictions? A Material Perspective on Echo-Based Depth Estimation**
+<h3 align="center">Same Layout, Different&nbsp;Predictions?<br>A Material Perspective on Echo&#8209;Based Depth Estimation</h3>
 
-Paper link pending · [Data&nbsp;format](docs/data.md) · **[Experiments&nbsp;→](docs/experiments.md)**
-
-You can [check the reported results](docs/experiments.md#check-the-reported-results) on a CPU using the included room-level measurements. The room files and waveforms needed for training and evaluation are pending release.
+<p align="center">Paper · <a href="docs/data.md">Dataset</a> · <a href="docs/experiments.md">Experiments</a></p>
 
 <table>
 <tr>
-<td width="32%" align="center" valign="middle"><img src="docs/figures/figure-1.png" width="235" alt="Gypsum Board and Acoustic Tile at the same pose. The two predicted depth maps flank the shared ground truth."></td>
+<td width="32%" align="center" valign="middle"><img src="docs/figures/figure-1.png" width="235" alt="The reference wall material (Gypsum Board) and its replacement (Acoustic Tile) at the same pose. The two predicted depth maps flank the shared ground truth."></td>
 <td valign="middle">
 <h2>What happens to the predicted depth if we change only the wall material?</h2>
-<p>Both the distance to a wall and the way its surface reflects sound affect an echo. How can we separate these effects?</p>
-<p>EchoPalette lets us compare wall materials at the <strong>same pose in the same room</strong>. The depth map stays the same, so we can measure how the prediction changes when we change the wall material.</p>
-<p>Each network estimates depth from the left and right echo spectrograms alone. We compare its prediction with the ground-truth depth map for that pose.</p>
+<p>When an echo-based depth estimator loses accuracy in an unfamiliar room, it can be difficult to separate the effects of room geometry from those of surface acoustics.</p>
+<p>We built EchoPalette to isolate the effect of wall material. At the <strong>same pose in the same room</strong>, we varied only the wall material and obtained different echoes for a single ground-truth depth map.</p>
+<p>We use the left and right echo spectrograms as the sole input to each depth estimation network.</p>
 </td>
 </tr>
 </table>
 
-**Figure 1. Depth predictions for two wall materials.** The room geometry, listener pose, excitation signal and network weights are identical in both tests. The bottom row shows the Gypsum Board prediction on the left, the shared ground truth in the centre and the Acoustic Tile prediction on the right. [View Figure 1 at full size](docs/figures/figure-1.png)
-
-> For all three networks, depth RMSE rose when we replaced the Gypsum Board used in training.
+**Figure 1.** We replaced our reference wall material (Gypsum Board) with Acoustic Tile at the same&nbsp;pose.
 
 ## How we built EchoPalette
 
-We built **82 rooms** in Blender. In each room we sampled 20 locations and used eight headings at each location, giving **13,120 observation poses**.
+We modelled **82 rooms** in [Blender](https://github.com/blender/blender) and sampled **13,120 observation poses** across 11 layout families.
 
-At each pose, we rendered one depth map with Habitat-Sim and simulated a binaural room impulse response (RIR) for each of ten wall materials with SoundSpaces 2.0. This gave us 131,200 binaural RIRs.
+At each pose, we used [Habitat-Sim](https://github.com/facebookresearch/habitat-sim) to render a depth map and [SoundSpaces 2.0](https://github.com/facebookresearch/sound-spaces) to simulate a binaural room impulse response (RIR) for each of ten wall materials.
 
 <p align="center"><img src="docs/figures/figure-2.png" width="624" alt="Eleven room layout families, pose sampling and echo synthesis. Ten wall materials and four excitation signals yield 40 inputs per pose, all with the same depth map."></p>
 
-**Figure 2. From one pose to 40 echo inputs.** P1–P11 denote the room layout families. The grid shows ten wall materials in rows and four excitation signals in columns. The highlighted cell pairs Acoustic Tile (m<sub>4</sub>) with a linearly frequency-modulated (LFM) sweep. All 40 inputs at pose <em>q</em> share the same depth map <em>D</em><sub>q</sub>. [View Figure 2 at full size](docs/figures/figure-2.png)
+**Figure 2.** Ten wall materials and four excitation signals give us 40 different echo inputs for the same depth map.
 
-We convolve the sweep with the first 70 ms of each ear’s RIR. We then convert both echoes to magnitude spectrograms and resize them to form a 2 × 256 × 256 input.
+## Training and testing
 
-## How we trained and tested the models
+For our baseline, we used the same wall material for training and testing. We chose **Gypsum Board** and trained EchoNet, BatNet and AHMF-Net once for each of the four excitation signals. We tested all 12 models at 1,760 poses in 11 held-out rooms.
 
-We used 60 rooms for training, 11 for validation and 11 for testing. For each of the four signals, we trained three networks on the same 9,600 poses with Gypsum Board walls.
-
-For each of the 12 models, we selected the checkpoint with the lowest room-averaged validation RMSE on Gypsum Board. We then froze the weights and evaluated all ten wall materials at the same 1,760 test poses.
-
-## Gypsum Board baselines
-
-**Table 5. Test results for all 12 baselines.** Model names link to training settings.
+<details>
+<summary>Baseline test results for all 12 models on Gypsum Board</summary>
 
 <table>
 <thead>
@@ -63,29 +54,39 @@ For each of the 12 models, we selected the checkpoint with the lowest room-avera
 </tbody>
 </table>
 
-We compute each metric per depth map, average over the 160 poses in each room and then give all 11 test rooms equal weight. RMSE and MAE are in metres. AbsRel and δ₁–δ₃ are unitless. Arrows indicate whether lower (↓) or higher (↑) values are better.
+</details>
 
-## Contents
+## Depth predictions across wall materials
 
-- **[EchoPalette Dataset](docs/experiments.md#dataset)** · Data format, room splits and echo inputs
-- **[Model Training & Evaluation](docs/experiments.md#models)** · Baselines, cross-material tests and fine-tuning
-- **[Acoustic Analysis](docs/experiments.md#acoustics)** · RIR changes, depth errors and scattering
+We then replaced Gypsum Board with each of the other nine materials and tested the models again at the same poses, keeping their weights fixed.
+
+<p align="center"><img src="docs/figures/figure-3.png" width="848" alt="Three test poses, one per row. The room view and true depth are followed by EchoNet predictions for Gypsum Board, Acoustic Tile and Brick. In the last row, the far wall visible in the ground truth appears much closer in both replacement conditions. All depth maps share a 0 to 6 metre scale."></p>
+
+**Figure 3.** Depth predictions from EchoNet at three test poses using a linear frequency sweep. RGB views are shown for reference only.
+
+Across the full test set, **Acoustic Tile** produced the largest increase in root mean square error (RMSE) for every model. The increase averaged **0.335&nbsp;m** across the 12 models relative to Gypsum Board.
+
+In all six runs, [fine-tuning on Acoustic Tile or Concrete Block](docs/experiments.md#dependence-on-the-training-material) made the networks more accurate on the new material than on Gypsum Board.
+
+In our [acoustic analysis](docs/experiments.md#acoustic-changes-associated-with-depth-errors), larger changes in the local time–frequency structure of room responses tended to coincide with larger increases in depth error.
 
 ## Acknowledgments
 
-We thank the developers of [Blender](https://github.com/blender/blender) and [Habitat-Sim](https://aihabitat.org/docs/habitat-sim/) for the tools we used to build rooms and render RGB-D views. The [SoundSpaces 2.0](https://soundspaces.org/) and [RLR Audio Propagation](https://github.com/facebookresearch/rlr-audio-propagation) teams made our binaural acoustic simulations possible.
-
-We also thank the researchers who shared the methods and code behind our three baselines.
+We thank the developers of [Blender](https://github.com/blender/blender), [Habitat-Sim](https://aihabitat.org/docs/habitat-sim/), [SoundSpaces 2.0](https://soundspaces.org/) and [RLR Audio Propagation](https://github.com/facebookresearch/rlr-audio-propagation), and the authors of the three baseline methods for sharing their work.
 
 - **EchoNet** uses the SimpleAudioDepthNet audio branch from [Beyond Image to Depth](https://github.com/krantiparida/beyond-image-to-depth) by Parida et al.
-- **BatNet** follows the audio U-Net from the [BatVision](https://github.com/amandinebtto/Batvision-Dataset) project by Brunetto et al.
+- **BatNet** follows the audio U-Net from [BatVision](https://github.com/amandinebtto/Batvision-Dataset) by Brunetto et al.
 - **AHMF-Net** follows the architecture of Zhang et al. and draws on their [public test code](https://github.com/wjzhang-ai/AHMF-Net).
 
 <details>
 <summary>Room layout references and speech sample</summary>
 
-The layouts and methods described in [ZInD](https://github.com/zillow/zind), [LayoutNet](https://arxiv.org/abs/1803.08999) and [Structured3D](https://structured3d-dataset.org/) informed our room designs.
+We drew on [ZInD](https://github.com/zillow/zind), [LayoutNet](https://arxiv.org/abs/1803.08999) and [Structured3D](https://structured3d-dataset.org/) when designing the room layouts.
 
-For the speech signal, we used a short [LibriSpeech](https://www.openslr.org/12/) excerpt available through [librosa](https://github.com/librosa/librosa). See the [source and processing notes](docs/provenance.md) for the recording credit and processing steps.
+For the speech signal, we used a short [LibriSpeech](https://www.openslr.org/12/) excerpt narrated by Garth Comira and distributed through [librosa](https://github.com/librosa/librosa). The [processing notes](docs/provenance.md) describe how we prepared the waveform.
 
 </details>
+
+## License
+
+We have not assigned a project-wide license. We are reviewing permissions for the code, data and model weights separately. See [sources and permissions](docs/provenance.md) for third-party notices.
