@@ -2,7 +2,7 @@
 
 [← EchoPalette](../README.md) · [Experiments](experiments.md)
 
-EchoPalette contains **131,200 binaural room impulse responses (RIRs)** for ten wall materials at 13,120 poses in 82 simulated rooms.
+EchoPalette contains **131,200 binaural room impulse responses (RIRs)** for ten wall materials at 13,120 poses in 82 simulated rooms. At each pose, the ten material-specific RIRs share the same RGB image and ground-truth depth map.
 
 <a name="download"></a>
 
@@ -44,6 +44,22 @@ All four examples use Gypsum Board walls and a linear frequency sweep. We render
 
 <a name="data-format"></a>
 
-Each room has its own HDF5 file with the original Habitat-Sim RGB images, depth maps and RIRs. See `DATA.md` in the download for the file structure and field definitions.
+## Dataset overview
+
+| Property | Specification |
+|---|---|
+| Simulated rooms | 82 across 11 geometry families |
+| Observation poses | 13,120 (160 per room) |
+| Wall materials | 10 |
+| Binaural RIRs | 131,200 |
+| RGB–depth pairs | 13,120 |
+| RGB and depth resolution | 128 × 128 |
+| Sampling rate | 44.1 kHz |
+| RIR duration | 70 ms |
+| Excitation signals | LFM, ESS, MLS, and speech |
+| Room split (train / validation / test) | 60 / 11 / 11 |
+| Storage format | HDF5 (lossless gzip compression) |
+
+Each HDF5 file contains the original Habitat-Sim RGB images, depth maps and RIRs for one room. See `DATA.md` in the download for an overview of the main fields.
 
 [Sources and permissions](provenance.md)
