@@ -2,7 +2,10 @@
 
 <h3 align="center">Same Layout, Different&nbsp;Predictions?<br>A Material Perspective on Echo&#8209;Based Depth Estimation</h3>
 
-<p align="center">Paper · <a href="docs/data.md">Dataset</a> · <a href="docs/experiments.md">Experiments</a></p>
+<p align="center">
+  <a href="docs/data.md">Dataset</a> · <a href="https://zenodo.org/records/25196113">Zenodo</a> · <a href="docs/experiments.md">Experiments</a><br>
+  <em>The paper will be shared upon acceptance.</em>
+</p>
 
 <table>
 <tr>

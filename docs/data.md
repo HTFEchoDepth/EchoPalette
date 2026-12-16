@@ -6,7 +6,7 @@ EchoPalette contains **131,200 binaural room impulse responses (RIRs)** for ten 
 
 <a name="download"></a>
 
-**Download EchoPalette on Zenodo (3.19&nbsp;GB)**
+**[Download EchoPalette on Zenodo (3.19&nbsp;GB)](https://zenodo.org/records/25196113)**
 
 <details>
 <summary>Try one room (38.4&nbsp;MB)</summary>
